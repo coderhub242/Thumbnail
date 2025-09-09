@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+html, body, #__next {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Video specific fix */
+video {
+  display: block;
+}
+
+.blinking-cursor {
+  display: inline-block;
+  width: 1ch;
+  animation: blink 1s steps(2, start) infinite;
+  color: #60a5fa; /* Tailwind's blue-400 */
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}

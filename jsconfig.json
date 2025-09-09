@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"] // Or specify folders like "@/components/*": ["components/*"]
+    }
+  },
+  "exclude": ["node_modules"]
+}
